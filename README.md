@@ -1,92 +1,23 @@
-# 👋 Hi, I'm Ahsan Javaid
+# Hi, I'm Ahsan Javaid
+Founder of [Solvronix](https://www.solvronix.com). We build and run ERPNext systems
+for manufacturers, and products on the Frappe Framework.
 
-💼 ERPNext & Frappe Developer | Production ERP Implementer | Server Infrastructure Specialist
+## Products
+- **[Solvronix Pilot](https://pilot.solvronix.com):** ask your ERPNext data questions in plain language.
+  Read-only, uses ERPNext's own permissions and OAuth login.
+- **Solvronix Desk:** a clean, modern look for ERPNext. Live on the Frappe Cloud Marketplace.
+- **Pilot Connector:** the ERPNext app that connects a site to Pilot. Live on the Frappe Cloud Marketplace.
+## ERPNext work
+- Livestock genetics lab: lab quality checks before production, straw-to-bull traceability,
+- 
+  IAS 41 biological-asset accounting
+- Cable manufacturer: BOMs, work orders, manufacturing stock flow, HR and payroll
+- QuickBooks → ERPNext migration of about 1 million invoices
+- ZKTeco ADMS receiver (Python/Flask): biometric attendance straight into ERPNext
+- School ERP with 1,400+ student portals
 
----
+## Stack
+Python · JavaScript · Vue.js · Frappe/ERPNext · REST APIs · MariaDB · Linux · Nginx · Git
 
-## 🚀 Helping Businesses Automate & Scale with ERPNext
-
-I help **schools, institutes, and businesses** build powerful, scalable, and customized ERP solutions using **Frappe & ERPNext**.
-
-If you're looking to:
-
-✔ Digitize your school or company operations
-✔ Manage 1000+ users smoothly
-✔ Customize ERPNext according to your workflow
-✔ Build APIs & integrations
-✔ Deploy ERPNext securely on production servers
-
-You're in the right place.
-
----
-
-## 💼 What I Can Do For You
-
-### 🎓 Education ERP Solutions
-
-* Student Information System setup
-* 1400+ student portal management
-* Fee management & automation
-* Guardian & reporting systems
-* Custom script reports & print formats
-
-### 👨‍💼 HR & Payroll Customization
-
-* HRMS customization
-* Payroll workflows
-* Employee lifecycle automation
-* Custom approval systems
-
-### ⚙️ ERPNext Custom Development
-
-* Custom Apps & Modules
-* Workflow automation
-* Role-based permission systems
-* REST API integrations
-* Data migration & system optimization
-
-### 🌐 Deployment & Server Management
-
-* Linux server setup
-* Bench production deployment
-* Nginx & Supervisor configuration
-* Fail2Ban security hardening
-* Performance optimization for high users
-
----
-
-## 🛠 Tech Stack
-
-**Languages:**
-Python | JavaScript | SQL
-
-**Frameworks & Platforms:**
-Frappe Framework | ERPNext | Vue.js | React | Tailwind CSS
-
-**Databases:**
-MariaDB | MySQL | SQLite
-
-**DevOps & Tools:**
-Git | Linux | Bench CLI | Nginx | Supervisor | REST APIs
-
----
-
-## 🎯 Why Work With Me?
-
-✔ Business-focused solutions (not just coding)
-✔ Clean & maintainable code
-✔ Scalable architecture for 1000+ users
-✔ Performance-optimized systems
-✔ Long-term support mindset
-✔ Clear communication & professional delivery
-
-I don’t just build features — I build systems that **work reliably in real business environments.**
-
----
-
-
-## 📬 Let's Work Together
-
-📧 Email:
-[ehsanjavaid321@gmail.com](mailto:ehsanjavaid321@gmail.com)
-
+## Contact
+ehsanjavaid321@gmail.com · [solvronix.com](https://www.solvronix.com) · [LinkedIn](https://www.linkedin.com/in/ehsanjavaid)
